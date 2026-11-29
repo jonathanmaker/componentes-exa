@@ -1,0 +1,27 @@
+{
+  "name": "examen-programacion-componentes-iplacex",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Examen Programación de Componentes IPLACEX - React, Bootstrap, React Router, Axios y Firebase (Firestore, Auth, Storage) + Cordova APK",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "build:cordova": "vite build --mode cordova --base=./",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "axios": "^1.7.9",
+    "bootstrap": "^5.3.3",
+    "bootstrap-icons": "^1.11.3",
+    "firebase": "^11.1.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.28.0",
+    "simple-react-validator": "^1.6.2"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^5.4.11"
+  }
+}

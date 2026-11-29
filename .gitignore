@@ -1,0 +1,35 @@
+# Dependencias y compilación
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Credenciales privadas y secretos (NUNCA subir a GitHub)
+.env
+.env.*
+!*env.example
+!.env.cordova
+*firebase-adminsdk*.json
+configuracionGITHUB.MD
+*.keystore
+*.jks
+react-iplacex-6efd8-firebase-adminsdk-fbsvc-029d5578e3.json
+
+# Firebase caché local
+.firebase/
+firebase-debug.log
+firestore-debug.log
+ui-debug.log
+
+# Archivos pesados autogenerados de Cordova (se mantiene config.xml documentado y APK final)
+cordova-android/node_modules/
+cordova-android/platforms/
+cordova-android/plugins/
+cordova-android/www/
+cordova-android/package-lock.json
+
+# Sistema operativo / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

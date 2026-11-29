@@ -1,0 +1,77 @@
+/* Estilos complementarios a Bootstrap 5 para IPLACEX TechStore */
+:root {
+  --iplacex-navy: #0f2942;
+  --iplacex-blue: #1a56db;
+  --iplacex-accent: #0ea5e9;
+  --bg-soft: #f4f7fb;
+}
+
+body {
+  background-color: var(--bg-soft);
+  color: #1e293b;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  min-height: 100vh;
+}
+
+.navbar-iplacex {
+  background: linear-gradient(135deg, #0b1f33 0%, #163a5f 100%);
+}
+
+.hero-banner {
+  background: linear-gradient(135deg, #0f2942 0%, #1e40af 100%);
+  color: #ffffff;
+  border-radius: 1rem;
+}
+
+.card-hover {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card-hover:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 0.75rem 1.5rem rgba(15, 41, 66, 0.12) !important;
+}
+
+.product-img-wrapper {
+  height: 200px;
+  overflow: hidden;
+  background-color: #e2e8f0;
+  position: relative;
+}
+
+.product-img-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.card-hover:hover .product-img-wrapper img {
+  transform: scale(1.04);
+}
+
+/* Mensajes de validación generados por simple-react-validator */
+.srv-validation-message {
+  color: #dc3545;
+  font-size: 0.85rem;
+  font-weight: 500;
+  margin-top: 0.25rem;
+}
+
+.lifecycle-console {
+  background-color: #0f172a;
+  color: #38bdf8;
+  font-family: 'Consolas', 'Monaco', monospace;
+  font-size: 0.8rem;
+  max-height: 150px;
+  overflow-y: auto;
+  border-radius: 0.5rem;
+}
+
+.storage-preview-img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-top-left-radius: 0.5rem;
+  border-top-right-radius: 0.5rem;
+}
