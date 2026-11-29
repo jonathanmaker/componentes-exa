@@ -15,8 +15,9 @@ configuracionGITHUB.MD
 *.jks
 react-iplacex-6efd8-firebase-adminsdk-fbsvc-029d5578e3.json
 
-# Firebase caché local
+# Firebase y Netlify caché local
 .firebase/
+.netlify/
 firebase-debug.log
 firestore-debug.log
 ui-debug.log
