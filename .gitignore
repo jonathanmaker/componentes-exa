@@ -29,6 +29,9 @@ cordova-android/plugins/
 cordova-android/www/
 cordova-android/package-lock.json
 
+# Carpeta local de entregables comprimidos para plataforma IPLACEX
+entregables/
+
 # Sistema operativo / IDE
 .DS_Store
 Thumbs.db
